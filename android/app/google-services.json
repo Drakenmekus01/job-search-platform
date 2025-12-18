@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "64977123071",
+    "project_id": "informal-job-matching-platform",
+    "storage_bucket": "informal-job-matching-platform.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:64977123071:android:1d9b0ccd62804cddfd7eca",
+        "android_client_info": {
+          "package_name": "com.example.informal_jobsearch_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkFzCZELAsgATmvcJC9nNZRjin0gVTWL4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
